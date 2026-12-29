@@ -1,0 +1,61 @@
+# 风铃游戏 (Wind Chime Games)
+
+> 风铃游戏（Wind Chime Games）是一家 2025 年 12 月成立于加拿大的独立游戏工作室。我们希望做出上手轻松、让人放不下、也值得反复回味的游戏。已在 Steam 发售：《修仙道》（修仙轻度肉鸽动作游戏，已推出免费试玩版）、《丹道宗师》（修仙炼丹增量游戏）和《万里仙途》（2D 横版修仙放置游戏）。正在开发：《大唐门吏》（唐代城门查验模拟游戏）。
+
+## 基本信息
+
+- 官方网站: https://windchimegames.com/zh-cn/
+- 成立时间: 2025 年 12 月
+- 所在地: 加拿大
+- 平台: Steam (Windows, Linux)
+- 语言: 简体中文, 英语, 日语, 繁体中文
+- 联系我们: https://windchimegames.com/zh-cn/contact/
+- 官方渠道: [Steam](https://store.steampowered.com/curator/46609132), [YouTube](https://www.youtube.com/@windchimegamestudio), [LinkedIn](https://linkedin.com/company/fenglingstudio)
+
+## 游戏
+
+- [Steam 游戏对比](https://windchimegames.com/zh-cn/games/#compare)
+- [大唐门吏](https://windchimegames.com/zh-cn/games/gate-of-tang/): 唐代城门查验模拟游戏 | 即将推出 · 2027 年第一季度 | Windows, Linux | Steam 商店页面: https://store.steampowered.com/app/5668450/ | 其他语言名称: Gate of Tang, 大唐門吏 | [游戏资料（Markdown）](https://windchimegames.com/zh-cn/games/gate-of-tang/facts.md)
+  在长安春明门查验通行证与官印，历经从盛唐到安史之乱的二十一年。
+- [修仙道](https://windchimegames.com/zh-cn/games/path-of-cultivation/): 修仙轻度肉鸽动作游戏 | 已发售 · 免费试玩 · 2026年12月23日 · US$11.99 | Windows, Linux | Steam 商店页面: https://store.steampowered.com/app/5463680/ | Steam 免费试玩版: https://store.steampowered.com/app/5661730/ | 其他语言名称: Path of Cultivation, 修仙の道 | [游戏资料（Markdown）](https://windchimegames.com/zh-cn/games/path-of-cultivation/facts.md)
+  每次升级从三门功法中选一门，回营后炼丹、强化装备、突破境界。
+- [丹道宗师](https://windchimegames.com/zh-cn/games/alchemy-master/): 修仙炼丹增量游戏 | 已发售 · 2026年10月3日 · US$6.99 | Windows, Linux | Steam 商店页面: https://store.steampowered.com/app/5201260/ | 其他语言名称: Alchemy Master, 丹道宗師, 錬丹宗師 | [游戏资料（Markdown）](https://windchimegames.com/zh-cn/games/alchemy-master/facts.md)
+  经营丹室，升级丹炉，靠服丹积累修为，从练气一路突破十三个境界。
+- [万里仙途](https://windchimegames.com/zh-cn/games/cultivation-road/): 2D 横版修仙放置游戏 | 已发售 · 2026年8月19日 · US$5.99 | Windows, Linux | Steam 商店页面: https://store.steampowered.com/app/5026010/ | 其他语言名称: Cultivation Road, 萬里仙途, 果てなき仙路 | [游戏资料（Markdown）](https://windchimegames.com/zh-cn/games/cultivation-road/facts.md)
+  带领十二位道友自动闯关，沿途收集法宝，经营自己的宗门。
+
+价格为 Steam 美元区标价，其他地区的价格与折扣可能不同。
+
+## 游戏指南
+
+- [《修仙道》试玩版存档怎么继承到正式版？](https://windchimegames.com/zh-cn/support/path-of-cultivation-demo-save/) — 在《修仙道》正式版的「修行记录」里选中试玩存档，点击「升级为完整版存档」并确认。第一章没打完也能继承。升级会直接转换原槽位，确认后无法撤回。
+- [《丹道宗师》离线收益怎么算？转生上限与时长计算器](https://windchimegames.com/zh-cn/support/alchemy-master-offline-earnings/) — 《丹道宗师》首轮每次离线最多结算 24 小时，每完成一次转生增加 3 小时，第 16 次达到 72 小时上限。离开不足 1 分钟或读取手动存档都不会结算。
+- [《万里仙途》道友怎么突破？按钮变灰和等级卡住的原因](https://windchimegames.com/zh-cn/support/cultivation-road-ally-breakthroughs/) — 《万里仙途》的道友达到突破等级后，需要主角先达到目标境界，再花费灵石突破。按钮变灰时，把鼠标移到按钮上就能查看主角所需的境界。
+
+## 工作室新闻
+
+- [《修仙道》现已在 Steam 正式发售](https://windchimegames.com/zh-cn/news/path-of-cultivation-launch/) (2026年12月23日): 走出青竹原，踏遍人界七地。完整版收录四十关、四十位首领，通关后还可反复挑战太古试炼。
+- [新作公布：《大唐门吏》](https://windchimegames.com/zh-cn/news/gate-of-tang-announced/) (2026年12月14日): 全新唐代城门查验模拟游戏《大唐门吏》现已上线 Steam 商店页！在盛唐至安史之乱的二十一年里，守好长安春明门。
+- [《修仙道》免费试玩版现已上线](https://windchimegames.com/zh-cn/news/path-of-cultivation-demo/) (2026年12月3日): 《修仙道》免费试玩版包含第一章三关、三位首领和 21 门功法，试玩存档可升级到正式版。《修仙道》已于 2026年12月23日 在 Steam 发售，支持 Windows、Linux。
+- [新作公布：《修仙道》](https://windchimegames.com/zh-cn/news/path-of-cultivation-announced/) (2026年10月20日): 回看《修仙道》首次公开时介绍的人界篇地图、七个地区与四十个关卡。《修仙道》已于 2026年12月23日 在 Steam 发售，支持 Windows、Linux。
+- [《丹道宗师》现已在 Steam 正式发售](https://windchimegames.com/zh-cn/news/alchemy-master-launch/) (2026年10月3日): 点燃丹炉：我们的修仙炼丹放置成长游戏今日上线。
+- [《万里仙途》现已在 Steam 正式发售](https://windchimegames.com/zh-cn/news/cultivation-road-launch/) (2026年8月19日): 我们的第一款游戏正式上线！一路向东，结伴修行，踏上万里仙途。
+- [你好，世界：风铃游戏成立了](https://windchimegames.com/zh-cn/news/studio-founded/) (2025年12月15日): 一家新的独立游戏工作室在加拿大成立——这是我们是谁，以及我们想做什么。
+
+## 站点页面
+
+- [关于我们](https://windchimegames.com/zh-cn/about/): 风铃游戏是一家 2025 年 12 月成立于加拿大的独立游戏工作室。
+- [我们的游戏](https://windchimegames.com/zh-cn/games/): 我们已经发布的每一款游戏，以及正在开发中的新作。
+- [新闻](https://windchimegames.com/zh-cn/news/): 风铃游戏的公告、版本更新与开发日志。
+- [媒体与新闻](https://windchimegames.com/zh-cn/press/): 风铃游戏的媒体资料包、标志、工作室简介与媒体联系方式。
+- [支持](https://windchimegames.com/zh-cn/support/): 查阅《修仙道》试玩存档继承步骤，计算《丹道宗师》离线收益时长，排查《万里仙途》道友突破条件。这里还提供购买、存档和技术支持常见问题。
+- [联系我们](https://windchimegames.com/zh-cn/contact/): 联系风铃游戏：技术支持、商务合作、媒体与招聘。
+- [加入我们](https://windchimegames.com/zh-cn/careers/): 加入风铃游戏——团队文化、价值观与申请方式。
+
+## Optional
+
+- [本站全部内容（单个 Markdown 文件）](https://windchimegames.com/zh-cn/llms-full.txt)
+- [隐私政策](https://windchimegames.com/zh-cn/privacy/)
+- [使用条款](https://windchimegames.com/zh-cn/terms/)
+- [AI 内容说明](https://windchimegames.com/zh-cn/legal/ai-disclosure/)
+- 本文件的其他语言版本: [English](https://windchimegames.com/llms.txt), [繁體中文](https://windchimegames.com/zh-tw/llms.txt), [日本語](https://windchimegames.com/ja/llms.txt)

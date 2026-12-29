@@ -1,0 +1,61 @@
+# Wind Chime Games
+
+> Wind Chime Games は、2025年12月にカナダで設立されたインディーゲームスタジオです。気軽に始められて、つい夢中になり、何度でも戻ってきたくなるゲームを作っています。Steam で発売中：『修仙の道』（仙侠ローグライトアクション、無料体験版配信中）、『錬丹宗師』（仙侠錬丹インクリメンタルゲーム）、『果てなき仙路』（2D横スクロール放置型修仙ゲーム）。開発中：『大唐門吏』（唐代城門審査シミュレーション）。
+
+## 基本情報
+
+- 公式サイト: https://windchimegames.com/ja/
+- 設立: 2025年12月
+- 所在地: カナダ
+- プラットフォーム: Steam (Windows, Linux)
+- 対応言語: 簡体中国語, 英語, 日本語, 繁体中国語
+- お問い合わせ: https://windchimegames.com/ja/contact/
+- 公式チャンネル: [Steam](https://store.steampowered.com/curator/46609132), [YouTube](https://www.youtube.com/@windchimegamestudio), [LinkedIn](https://linkedin.com/company/fenglingstudio)
+
+## ゲーム
+
+- [Steam タイトルを比較](https://windchimegames.com/ja/games/#compare)
+- [大唐門吏](https://windchimegames.com/ja/games/gate-of-tang/): 唐代城門審査シミュレーション | 近日登場 · 2027年第1四半期 | Windows, Linux | Steam ストアページ: https://store.steampowered.com/app/5668450/ | 他言語での名称: Gate of Tang, 大唐门吏 | [ゲーム情報（Markdown）](https://windchimegames.com/ja/games/gate-of-tang/facts.md)
+  長安の春明門で通行証と官印を確かめ、盛唐から安史の乱までの二十一年を生き抜きます。
+- [修仙の道](https://windchimegames.com/ja/games/path-of-cultivation/): 仙侠ローグライトアクション | 好評発売中 · 無料体験版 · 2026年12月23日 · US$11.99 | Windows, Linux | Steam ストアページ: https://store.steampowered.com/app/5463680/ | Steam 無料体験版: https://store.steampowered.com/app/5661730/ | 他言語での名称: Path of Cultivation, 修仙道 | [ゲーム情報（Markdown）](https://windchimegames.com/ja/games/path-of-cultivation/facts.md)
+  レベルアップごとに三つの功法から一つを選び、拠点で錬丹や装備強化に励みます。
+- [錬丹宗師](https://windchimegames.com/ja/games/alchemy-master/): 仙侠錬丹インクリメンタルゲーム | 好評発売中 · 2026年10月3日 · US$6.99 | Windows, Linux | Steam ストアページ: https://store.steampowered.com/app/5201260/ | 他言語での名称: Alchemy Master, 丹道宗师, 丹道宗師 | [ゲーム情報（Markdown）](https://windchimegames.com/ja/games/alchemy-master/facts.md)
+  丹室を経営し、丹炉を強化して丹薬を練り、練気から道祖まで十三の境界を突破します。
+- [果てなき仙路](https://windchimegames.com/ja/games/cultivation-road/): 2D横スクロール放置型修仙ゲーム | 好評発売中 · 2026年8月19日 · US$5.99 | Windows, Linux | Steam ストアページ: https://store.steampowered.com/app/5026010/ | 他言語での名称: Cultivation Road, 万里仙途, 萬里仙途 | [ゲーム情報（Markdown）](https://windchimegames.com/ja/games/cultivation-road/facts.md)
+  12人の仲間と自動で旅を進め、道中で宝物を集めながら宗派を育てる放置型ゲームです。
+
+価格は Steam の米ドル定価です。地域別価格やセール価格は異なる場合があります。
+
+## ゲームガイド
+
+- [『修仙の道』体験版のセーブデータを製品版に引き継ぐ方法](https://windchimegames.com/ja/support/path-of-cultivation-demo-save/) — 『修仙の道』の製品版で「修行記録」を開き、体験版のデータを選んで「製品版にアップグレード」を押します。第一章の途中でも引き継げます。一度変換すると元には戻せません。
+- [『錬丹宗師』オフライン収益の計算方法と転生ごとの上限](https://windchimegames.com/ja/support/alchemy-master-offline-earnings/) — 『錬丹宗師』のオフライン収益は転生前なら1回につき最大24時間分です。転生を終えるごとに3時間分ずつ増え、16回目で72時間分に達します。1分未満の不在や手動セーブの読み込みでは精算されません。
+- [『果てなき仙路』で道友が突破できないときの確認方法](https://windchimegames.com/ja/support/cultivation-road-ally-breakthroughs/) — 『果てなき仙路』で道友が突破するには、必要レベルと霊石に加え、主人公が先に目標の境界に達している必要があります。押せない突破ボタンにカーソルを合わせると、必要な境界がわかります。
+
+## スタジオニュース
+
+- [『修仙の道』Steam で発売開始！](https://windchimegames.com/ja/news/path-of-cultivation-launch/) (2026年12月23日): 青竹原の先へ。人界の七つの地域を巡り、全40ステージで40体のボスと対決。クリア後は「太古の試練」に何度でも挑めます。
+- [新作発表：『大唐門吏』](https://windchimegames.com/ja/news/gate-of-tang-announced/) (2026年12月14日): 唐代の城門審査シミュレーション新作『大唐門吏』の Steam ストアページを公開！盛唐から安史の乱の平定まで二十一年間、長安・春明門を守り抜こう。
+- [『修仙の道』無料体験版、配信開始！](https://windchimegames.com/ja/news/path-of-cultivation-demo/) (2026年12月3日): 『修仙の道』の無料体験版では第一章の全3ステージを遊べます。セーブデータは製品版に引き継げます。『修仙の道』は2026年12月23日に Steam で発売されました。Windows、Linux に対応しています。
+- [新作『修仙の道』を発表](https://windchimegames.com/ja/news/path-of-cultivation-announced/) (2026年10月20日): 『修仙の道』の初公開時に紹介した人界編の地図、7つの地域と40のステージを振り返ります。『修仙の道』は2026年12月23日に Steam で発売されました。Windows、Linux に対応しています。
+- [『錬丹宗師』Steam にて好評発売中](https://windchimegames.com/ja/news/alchemy-master-launch/) (2026年10月3日): 丹炉に火を灯せ。修仙×錬丹の放置成長ゲームが本日リリースされました。
+- [『果てなき仙路』Steam にて好評発売中](https://windchimegames.com/ja/news/cultivation-road-launch/) (2026年8月19日): 最初のタイトルがついにリリース！東へ旅し、仲間と共に修行の道を極めましょう。
+- [Hello, world：Wind Chime Games が誕生しました](https://windchimegames.com/ja/news/studio-founded/) (2025年12月15日): カナダで新しいインディーゲームスタジオが誕生しました。私たちが何者で、何を作りたいのかをご紹介します。
+
+## サイト内ページ
+
+- [スタジオについて](https://windchimegames.com/ja/about/): Wind Chime Games は 2025年12月にカナダで設立されたインディーゲームスタジオです。
+- [ゲーム](https://windchimegames.com/ja/games/): これまでにリリースしたゲームと、現在開発中のタイトルです。
+- [ニュース](https://windchimegames.com/ja/news/): Wind Chime Games からのお知らせ、アップデート情報、開発日誌。
+- [プレス・メディアの皆様へ](https://windchimegames.com/ja/press/): Wind Chime Games のプレスキット、ロゴ、ファクトシート、メディア窓口。
+- [サポート](https://windchimegames.com/ja/support/): 『修仙の道』体験版の引き継ぎ手順、『錬丹宗師』のオフライン収益の計算、『果てなき仙路』の道友の突破条件を紹介。購入やセーブに関する質問とお問い合わせ先も掲載しています。
+- [お問い合わせ](https://windchimegames.com/ja/contact/): Wind Chime Games へのお問い合わせ：サポート、ビジネス、プレス、採用。
+- [採用情報](https://windchimegames.com/ja/careers/): Wind Chime Games で働く――カルチャー、価値観、応募方法。
+
+## Optional
+
+- [サイト全体の内容（Markdown ファイル 1 つ）](https://windchimegames.com/ja/llms-full.txt)
+- [プライバシーポリシー](https://windchimegames.com/ja/privacy/)
+- [利用規約](https://windchimegames.com/ja/terms/)
+- [AI 利用について](https://windchimegames.com/ja/legal/ai-disclosure/)
+- このファイルの他言語版: [English](https://windchimegames.com/llms.txt), [简体中文](https://windchimegames.com/zh-cn/llms.txt), [繁體中文](https://windchimegames.com/zh-tw/llms.txt)

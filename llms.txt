@@ -1,0 +1,61 @@
+# Wind Chime Games
+
+> Wind Chime Games is an indie games studio founded in Canada in December 2025. We make games that are easy to pick up, hard to put down and worth coming back to. Out now on Steam: Path of Cultivation (Xianxia action roguelite, free demo available), Alchemy Master (Xianxia alchemy incremental game), and Cultivation Road (2D idle cultivation game). In development: Gate of Tang (Tang Dynasty gate-inspection sim).
+
+## Key facts
+
+- Official website: https://windchimegames.com/
+- Founded: December 2025
+- Based in: Canada
+- Platforms: Steam (Windows, Linux)
+- Languages: Simplified Chinese, English, Japanese, Traditional Chinese
+- Contact: https://windchimegames.com/contact/
+- Official channels: [Steam](https://store.steampowered.com/curator/46609132), [YouTube](https://www.youtube.com/@windchimegamestudio), [LinkedIn](https://linkedin.com/company/fenglingstudio)
+
+## Games
+
+- [Compare our Steam games](https://windchimegames.com/games/#compare)
+- [Gate of Tang](https://windchimegames.com/games/gate-of-tang/): Tang Dynasty gate-inspection sim | Coming soon · Q1 2027 | Windows, Linux | Steam store page: https://store.steampowered.com/app/5668450/ | Also known as: 大唐门吏, 大唐門吏 | [Game facts (Markdown)](https://windchimegames.com/games/gate-of-tang/facts.md)
+  Check passes and seals at the gates of Chang’an over 21 years.
+- [Path of Cultivation](https://windchimegames.com/games/path-of-cultivation/): Xianxia action roguelite | Out now · Free demo · December 23, 2026 · US$11.99 | Windows, Linux | Steam store page: https://store.steampowered.com/app/5463680/ | Free demo on Steam: https://store.steampowered.com/app/5661730/ | Also known as: 修仙道, 修仙の道 | [Game facts (Markdown)](https://windchimegames.com/games/path-of-cultivation/facts.md)
+  Pick one of three techniques each level and refine your build in camp.
+- [Alchemy Master](https://windchimegames.com/games/alchemy-master/): Xianxia alchemy incremental game | Out now · October 3, 2026 · US$6.99 | Windows, Linux | Steam store page: https://store.steampowered.com/app/5201260/ | Also known as: 丹道宗师, 丹道宗師, 錬丹宗師 | [Game facts (Markdown)](https://windchimegames.com/games/alchemy-master/facts.md)
+  Brew pills, upgrade your furnace and ascend through 13 realms.
+- [Cultivation Road](https://windchimegames.com/games/cultivation-road/): 2D idle cultivation game | Out now · August 19, 2026 · US$5.99 | Windows, Linux | Steam store page: https://store.steampowered.com/app/5026010/ | Also known as: 万里仙途, 萬里仙途, 果てなき仙路 | [Game facts (Markdown)](https://windchimegames.com/games/cultivation-road/facts.md)
+  Let 12 companions fight alongside you as you collect relics and grow your sect.
+
+Prices are Steam list prices in the US. Regional prices and discounts may differ.
+
+## Game guides
+
+- [How to transfer a Path of Cultivation demo save](https://windchimegames.com/support/path-of-cultivation-demo-save/) — In Path of Cultivation, select Play, find your demo slot under Records and choose Upgrade to Full Game. You can transfer mid-chapter. The change is permanent.
+- [Alchemy Master offline earnings calculator and caps](https://windchimegames.com/support/alchemy-master-offline-earnings/) — Alchemy Master credits up to 24 hours per absence, plus 3 hours per completed reincarnation. The cap reaches 72 hours after 16 reincarnations.
+- [Why can’t my ally break through in Cultivation Road?](https://windchimegames.com/support/cultivation-road-ally-breakthroughs/) — A Cultivation Road ally needs the right level and enough Spirit Stones. Your hero must reach the target realm first. Hover over the button to check it.
+
+## Studio news
+
+- [Path of Cultivation is out now on Steam](https://windchimegames.com/news/path-of-cultivation-launch/) (December 23, 2026): Venture beyond Greenbamboo Plain to explore seven regions, face forty bosses and put your builds to the test in the Primordial Trial.
+- [Announcing Gate of Tang](https://windchimegames.com/news/gate-of-tang-announced/) (December 14, 2026): The Steam store page for Gate of Tang is live ahead of release. Inspect passes at Chang’an’s Chunming Gate across 21 years of history.
+- [The Path of Cultivation Free Demo Is Out Now](https://windchimegames.com/news/path-of-cultivation-demo/) (December 3, 2026): Play Chapter One for free and carry your demo save into the full game. Path of Cultivation launched on Steam for Windows and Linux on Dec 23, 2026.
+- [Announcing Path of Cultivation](https://windchimegames.com/news/path-of-cultivation-announced/) (October 20, 2026): Our first look at the seven regions and forty stages of the Mortal Realm. Path of Cultivation launched on Steam for Windows and Linux on Dec 23, 2026.
+- [Alchemy Master is out now on Steam](https://windchimegames.com/news/alchemy-master-launch/) (October 3, 2026): Light the furnace: our xianxia alchemy incremental game is available today.
+- [Cultivation Road is out now on Steam](https://windchimegames.com/news/cultivation-road-launch/) (August 19, 2026): Our first game has launched! Travel east, gather companions and cultivate beyond the realms.
+- [Hello, world: Wind Chime Games is here](https://windchimegames.com/news/studio-founded/) (December 15, 2025): A new indie games studio is founded in Canada — here is who we are and what we want to make.
+
+## Site pages
+
+- [About](https://windchimegames.com/about/): Wind Chime Games is an indie games studio founded in Canada in December 2025.
+- [Our games](https://windchimegames.com/games/): Every game we have released, and the ones we are working on right now.
+- [News](https://windchimegames.com/news/): Announcements, release notes and devlogs from Wind Chime Games.
+- [Press & media](https://windchimegames.com/press/): Press kit, logos, fact sheet and media contact for Wind Chime Games.
+- [Support](https://windchimegames.com/support/): Transfer a Path of Cultivation demo save, calculate Alchemy Master offline earnings and check ally breakthroughs in Cultivation Road. Find FAQs and support.
+- [Contact us](https://windchimegames.com/contact/): Contact Wind Chime Games for support, business, press or careers.
+- [Careers](https://windchimegames.com/careers/): Work with Wind Chime Games — culture, values and how to apply.
+
+## Optional
+
+- [Full content of this site in one Markdown file](https://windchimegames.com/llms-full.txt)
+- [Privacy Policy](https://windchimegames.com/privacy/)
+- [Terms of Use](https://windchimegames.com/terms/)
+- [AI Content Disclosure](https://windchimegames.com/legal/ai-disclosure/)
+- This file in other languages: [简体中文](https://windchimegames.com/zh-cn/llms.txt), [繁體中文](https://windchimegames.com/zh-tw/llms.txt), [日本語](https://windchimegames.com/ja/llms.txt)

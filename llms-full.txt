@@ -1,0 +1,809 @@
+# Wind Chime Games
+
+> Wind Chime Games is an indie games studio founded in Canada in December 2025. We make games that are easy to pick up, hard to put down and worth coming back to. Out now on Steam: Path of Cultivation (Xianxia action roguelite, free demo available), Alchemy Master (Xianxia alchemy incremental game), and Cultivation Road (2D idle cultivation game). In development: Gate of Tang (Tang Dynasty gate-inspection sim).
+
+## Key facts
+
+- Official website: https://windchimegames.com/
+- Founded: December 2025
+- Based in: Canada
+- Platforms: Steam (Windows, Linux)
+- Languages: Simplified Chinese, English, Japanese, Traditional Chinese
+- Contact: https://windchimegames.com/contact/
+- Official channels: [Steam](https://store.steampowered.com/curator/46609132), [YouTube](https://www.youtube.com/@windchimegamestudio), [LinkedIn](https://linkedin.com/company/fenglingstudio)
+
+## About
+
+A wind chime is simple: a little metal, a little string, and the wind. Yet when the breeze passes, it makes a sound that everyone nearby can enjoy. That is the kind of game we want to make.
+
+We started Wind Chime Games to build games that are easy to pick up, rich enough to master and generous with their content — and to bring them to players around the world in their own language.
+
+### What we believe
+
+- **Joy is the goal** Every mechanic, every screen and every update must make playing more fun.
+- **Respect players** Honest pricing, clear information and no dark patterns.
+- **Ship and listen** We release, gather feedback and keep improving — together with our community.
+- **For the world** Our games launch with full localization for players across languages.
+
+### Milestones
+
+- December 2025: Studio founded — Wind Chime Games is founded in Canada.
+- August 2026: Cultivation Road — Our journey-driven cultivation game launches on Steam.
+- October 2026: Alchemy Master — Our xianxia alchemy incremental game launches on Steam.
+- December 2026: Path of Cultivation — Our xianxia action roguelite launches on Steam.
+- Next: Gate of Tang — Our Tang Dynasty gate-inspection game is in development. Wishlist it on Steam!
+
+## Games
+
+Prices are Steam list prices in the US. Regional prices and discounts may differ.
+
+### Gate of Tang
+
+*One stamp decides the fate of travelers, Chang'an, and your own family.*
+
+Gate of Tang is coming to Steam in Q1 2027 for Windows and Linux. Check passes and seals at the gates of Chang’an over 21 years.
+
+#### [Game details](https://windchimegames.com/games/gate-of-tang/#details)
+
+- URL: https://windchimegames.com/games/gate-of-tang/
+- Last updated: December 27, 2026
+- Steam data as of: December 27, 2026
+- Steam App ID: 5668450
+- Steam store page: https://store.steampowered.com/app/5668450/
+- Release date: Q1 2027 · Coming soon
+- Platforms: Windows, Linux
+- Controls: Partial controller support
+- Genres: Tang Dynasty gate-inspection sim, Indie, RPG, Simulation, Strategy
+- Tags: Simulation, Strategy, Historical, Choices Matter, Management, Detective, Story Rich, Multiple Endings
+- Languages: Simplified Chinese (Full audio), English (Full audio), Japanese (Full audio), Traditional Chinese (Full audio)
+- Developer: Wind Chime Games
+- Publisher: Wind Chime Games
+- Also known as: 大唐门吏, 大唐門吏
+
+#### [Highlights](https://windchimegames.com/games/gate-of-tang/#features)
+
+- Alternate between Entry and Exit Posts, inspecting 13 document types with seals, maps, coins and scales
+- Uncaught culprits stir up incidents across Chang'an—spot omens early or intercept them fleeing the gate
+- Walk the honest path or take shady shortcuts across eight Tang bureaus and a living household economy
+- Span 21 years from the Golden Age through the An Lushan Rebellion, with 16 endings and 3 difficulties
+
+#### [About this game](https://windchimegames.com/games/gate-of-tang/#about)
+
+As a humble clerk at Tang Chang'an's Chunming Gate, inspect travel passes, seals, and cargo across 21 years from the Golden Age through the An Lushan Rebellion. Stay honest or take bribes—every stamp decides the fate of travelers, the capital, and your own family.
+
+The year is 742 AD, the first year of the Tianbao era. You sit behind a wooden desk at Chunming Gate—the eastern gateway of Tang Dynasty Chang'an.
+Beyond the gate stretches the great road toward Tongguan and Luoyang, alive with grain barges, northern wool traders, and Silk Road caravans. Behind you lie the 108 wards of the imperial capital. As an ordinary clerk with no noble backing, your seal and judgment are all that stand between your family's livelihood and the tides of history.
+
+###### Inspect Every Pass, Uncover Every Lie
+
+Alternate between the **Entry Post** and the **Exit Post**—screening newcomers for hidden threats on the way in, and checking departing travelers against wanted notices, stolen-goods lists, and fugitive rosters on the way out.
+
+- **Cross-Check Documents & Tools**: Examine 13 document types—including travel passes, local permits, ordination certificates, cargo manifests, foreign envoy papers, and official fish tallies—against your rulebook, seal registry, route map, ward map, coin samples, ruler, and steelyard.
+- **Question & Search**: Listen for regional accents, verify traveling companions, peel back concealed paper patches, inspect hidden trunk compartments, and test debased coins before deciding whether to approve, refuse, detain, or confiscate.
+- **Unpredictable Gate Incidents**: Urgent imperial couriers, noble carriages, surprise inspections, colleagues asking for favors, and suspects making a desperate run for the gate keep every shift on edge.
+
+###### One Wrong Stamp Echoes Through the Capital
+
+Letting the wrong person slip past is never the end of the story. Uncaught culprits act inside Chang'an according to their own skills and motives—ranging from neighborhood thefts to raids on imperial treasuries—damaging your local reputation, drawing disciplinary scrutiny, or triggering temporary emergency rules at the gate.
+Major plots leave omens in the morning gazette and your gate register. Spot the clues early to report them, call in favors for extra patrols, or catch the culprit red-handed trying to flee through the Exit Post with stolen goods.
+
+###### Keep Your Hands Clean—or Pocket the Difference?
+
+Your regular stipend barely covers daily rice and firewood, while capturing genuine offenders earns bounties. When prices soar, illness strikes, or creditors knock at your door, survival demands hard choices:
+
+- **By the Book**: Pawn heirlooms, trade in the East and West Markets, or borrow from colleagues and lenders to weather lean months.
+- **Shady Shortcuts**: Quietly accept bribes, under-report confiscated goods on the ledger, or unload hot items through a back-alley broker.
+- **Risk Without Omniscience**: Misconduct is not automatically punished—consequences strike only when rumors build, witnesses inform, or audits uncover the gap.
+- **Eight Bureaus & Favors**: Build connections across eight Chang'an offices through chance encounters at the gate. Visit officials on your tenth-day rest, fulfill requests, and spend hard-won favors when trouble closes in.
+
+###### Twenty-One Years at the Gate, One Family Through History
+
+Grounded in Tang history from **742 to 763 AD**, live through four eras—**Prosperity, Decline, Rebellion, and Recovery**—witnessing currency crackdowns, famine, the An Lushan uprising, the fall of Tongguan, the occupation and recapture of Chang'an, wartime coinage, and the salt monopoly. You cannot change the course of the empire, but you can shape your family's survival.
+
+- **Life at Home**: Watch your mother age, your wife weave to help ends meet, and your children grow—deciding on schooling, apprenticeships, marriages, and wartime conscription. Your household's fortunes are reflected directly on the dinner table, in room furnishings, and in family conversations.
+- **Play at the Pace of Years**: Take personal command on crucial shifts and fast-forward routine periods with automated handling, while four multi-year story arcs and recurring gate regulars evolve around your decisions.
+- **Sixteen Endings**: Earn a righteous legacy, quiet retirement, uneasy riches, exile, or ruin—and even after peace returns, keep guarding the gate for as long as you wish before choosing when to retire.
+
+###### Key Features
+
+- **Warm Hand-Painted Tang Aesthetic**: Four historical eras, shifting seasons, weather, and time-of-day lighting flow across the gate vista and a rich gallery of hand-painted event illustrations.
+- **Grounded Deduction Gameplay**: 13 document types, dozens of evolving gate regulations, and a varied cast of travelers assembled from modular portraits.
+- **Three Adjustable Difficulties**: Switch freely at any time between Forgiving, Standard, and Strict to tailor both inspection tension and household pressure.
+
+#### [System requirements](https://windchimegames.com/games/gate-of-tang/#requirements)
+
+**Minimum**
+
+- **OS:** Windows 10 (64-bit)
+- **Processor:** Dual-core 2.0 GHz (x86_64)
+- **Memory:** 4 GB RAM
+- **Graphics:** OpenGL 3.3 compatible GPU (1 GB VRAM)
+- **Storage:** 4 GB available space
+- **Additional Notes:** 1920x1080 recommended; supports 1280x720 windowed and 16:10 letterboxing.
+
+**Recommended**
+
+- **OS:** Windows 10 / 11 (64-bit)
+- **Processor:** Quad-core 2.5 GHz (x86_64)
+- **Memory:** 8 GB RAM
+- **Graphics:** OpenGL 3.3 compatible GPU (2 GB VRAM)
+- **Storage:** 4 GB available space
+- **Additional Notes:** SSD recommended.
+
+#### [FAQ](https://windchimegames.com/games/gate-of-tang/#faq)
+
+**[When will it be released?](https://windchimegames.com/games/gate-of-tang/#faq-release-date)**
+
+Gate of Tang is planned for Q1 2027 on Steam. Add it to your Steam wishlist to be notified at launch.
+
+**[Which platforms is it available on?](https://windchimegames.com/games/gate-of-tang/#faq-platforms)**
+
+It is planned for Steam on Windows and Linux (including SteamOS).
+
+**[Which languages are supported?](https://windchimegames.com/games/gate-of-tang/#faq-languages)**
+
+Interface, subtitles and full audio are planned for English, Simplified Chinese, Traditional Chinese and Japanese.
+
+#### [AI-generated content disclosure](https://windchimegames.com/games/gate-of-tang/#ai-title)
+
+During development, generative AI tools were used to assist in creating pre-generated visual assets (including character portraits, scene and event illustrations, desk props, and title artwork), the background music, as well as pre-recorded character voice assets. All generated outputs were guided by human-made references and individually reviewed, edited, composited, and packaged by the developer. This game does not contain any live-generated AI content during gameplay.
+
+### Path of Cultivation
+
+*One mortal's road to immortality.*
+
+Path of Cultivation launched on Steam for Windows and Linux on Dec 23, 2026. Pick one of three techniques each level and refine your build in camp. Try the free demo.
+
+#### [Game details](https://windchimegames.com/games/path-of-cultivation/#details)
+
+- URL: https://windchimegames.com/games/path-of-cultivation/
+- Last updated: December 26, 2026
+- Steam data as of: December 24, 2026
+- Steam App ID: 5463680
+- Steam store page: https://store.steampowered.com/app/5463680/
+- Free demo on Steam: https://store.steampowered.com/app/5661730/ · December 3, 2026
+- Release date: December 23, 2026 · Out now
+- US list price: US$11.99
+- Platforms: Windows, Linux
+- Controls: Full controller support
+- Genres: Xianxia action roguelite, Action, Indie, RPG
+- Tags: Action Roguelike, Xianxia, Roguelite, Wuxia, Isometric, Loot, Action RPG, Martial Arts
+- Languages: English (Full audio), Japanese (Full audio), Simplified Chinese (Full audio), Traditional Chinese (Full audio)
+- Developer: Wind Chime Games
+- Publisher: Wind Chime Games
+- Also known as: 修仙道, 修仙の道
+
+#### [Free demo — Path of Cultivation Demo](https://windchimegames.com/games/path-of-cultivation/#demo)
+
+Free demo of Path of Cultivation with all of chapter one. A xianxia action roguelite: dodge the hordes as your techniques fire on their own and pick one of three on each level-up. Beat bosses for gear and herbs, then grow stronger in Qingxi Town: raise your realm, study techniques and brew pills.
+
+- Complete Chapter One (Greenbamboo Plain): Qingxi Town camp and 3 stages
+- 3 multi-phase bosses, plus Torment and Calamity difficulties after clearing
+- 10 attack techniques, 11 passive techniques and the 4 Mortal steps up to Innate
+- Common, Uncommon and Rare gear, camp refining, 1-hour alchemy and 4-language voice acting
+
+#### [Highlights](https://windchimegames.com/games/path-of-cultivation/#features)
+
+- A xianxia action roguelite: fight hordes, pick one of three techniques per level-up
+- Seven regions, forty stages and forty bosses across the Mortal Realm
+- Break through realms, choose talents and forge gear back at camp
+- Keyboard & mouse or controller, with three save slots
+
+#### [About this game](https://windchimegames.com/games/path-of-cultivation/#about)
+
+A xianxia action roguelite. Fight, pick one of three techniques per level-up and loot advanced techniques, gear and materials. In camp, break through realms, choose talents, study techniques, enhance gear and brew pills. A mortal martial artist founds a sect and breaks the seal on Heaven's Gate.
+
+**Gameplay Footage Note:** Every clip and screenshot on this page is real gameplay captured from the current build. The story trailer is a cinematic; the gameplay trailer shows actual gameplay.
+
+###### The Mortal Realm: Seven Regions, Forty Stages
+
+Path of Cultivation follows one mortal's road to immortality. You are a youth from the martial hall of Qingxi Town: you drive the bandits from your home, live as a rogue cultivator, join a small sect, travel far and wide, serve in a great sect and found a sect of your own, then join every sect of the Mortal Realm to break the seal on the Heaven's Gate Secret Realm. The Mortal Realm spans seven regions, seven camps, forty stages and forty bosses, with forty-eight kinds of enemies that change from region to region. The first clear of every stage tells part of the story, and the narrator, the people of each camp and the bosses are all voiced. The world map clears its clouds as your journey reaches each new region. Beyond the Heaven's Gate Secret Realm, the Primordial Array Dais opens the Primordial Trial, which you can take on again and again, and at Spirit Transformation you will meet enemies and bosses found only there. The game supports keyboard and mouse or a controller, with three separate saves and automatic saving.
+
+###### Roguelite Runs: One Map, One Boss
+
+Every expedition is one run: a single map of nonstop battle, with enemies pouring in from every side. You move and dash out of danger while your attacks and techniques cast on their own. Aiming targets the nearest enemy by default, or you can aim with the mouse or the right stick. Defeating enemies raises your score; when it reaches the stage's goal, the boss arrives, and defeating it clears the stage, followed by fifteen seconds to gather the loot—and picking up a Spirit Pearl draws in every orb and Spirit Stone across the battlefield at once. Your level and techniques start over in every run, but your Cultivation, Spirit Stones and the gear, technique books and spirit herbs you bring back stay with you. Even a failed run only costs part of the items you picked up, depending on how much of the stage was left.
+
+###### Growing in a Run: Pick One of Three
+
+Pick up the experience enemies leave behind to level up. Each level-up offers three techniques: learn a new one or raise one you already have. You can hold up to six attack techniques and six passive techniques, drawn from twenty-four general attack techniques, twenty-two general passive techniques and the class techniques you have learned, and you can reroll or banish the offers you don't want a limited number of times. Reaching Lv. 15 triggers a form evolution that dramatically upgrades a technique's power and visual form, and holding the golden circle around battlefield chests grants extra gear or technique picks. Clearing from range, overpowering up close or holding steady: every run builds a different set.
+
+###### Bosses: Forty Stages, Forty Foes
+
+As your score nears the goal, "The Boss Approaches" appears, and the boss enters with its name and opening words. From bandit chiefs, rogue cultivators and demon-beast kings to ancient artifact spirits and sect patriarchs, each of the forty bosses has three to six moves and two or three phases. Heavy moves are marked on the ground in advance, the health bar shows the phases, and each new phase brings new moves. Read the warning, dash clear, then close in while it recovers.
+
+###### Seven Camps, Day and Night
+
+From Qingxi Town, Baishi Market and Yunjin City to the great Taiheng Sect and the Ningzhen Sect you found yourself, each of the seven camps has a look of its own. The people who guide you tell each part of the story there, and every camp offers the same five services: realms, techniques, enlightenment, refining and alchemy. Camps and battlefields share one cycle of day and night that follows your play time, and lanterns and spirit light come on as night falls.
+
+###### Cultivating Between Runs: Break Through
+
+Cultivation gained on an expedition is never taken away, even when the run fails. Back in camp, gather enough to raise your realm with the Dao Guardian: from Mortal (Mortal, Warrior, Grandmaster, Innate) through Qi Refining, Foundation Establishment, Core Formation and Nascent Soul to Spirit Transformation. Every step can take cultivation materials of your realm to raise its chance: a step within a major realm is certain once you add enough, while a breakthrough into a new major realm is harder, and materials can raise it to ninety percent at most. A failure costs part of the Cultivation and the materials you put in, but never your realm. Higher realms bring more attack, health, armor and attack speed, and open more gear and techniques.
+
+###### Techniques: Study and Class Arts
+
+With the Technique Mentor, spend Cultivation to study techniques and raise their base effects for good, with no cap. Class techniques must first be found as technique books: the Sword Cultivator has twelve. An active one has three parts, Martial Art, Incantation and Divine Art, and a passive one has Root Tempering, Origin Nurturing and Mind Method; each part has three layers, learned in order from the first layer of the first part. The deeper you go, the higher the damage, area, projectile count or number of ticks. Technique books drop in stages, with deeper layers in later stages, and the class techniques you learn (up to six) join the level-up offers in your runs.
+
+###### Enlightenment: Choose Your Talents
+
+Each new major realm opens another row of three talents with the Enlightenment Mentor, covering attack, health, critical hits, cooldowns, attack area, spell range, movement speed, pickup radius, treasure find and more. Talent points come from your realms and from the first clears of a few key stages, but never enough to take every talent, so choose what suits your build. Click a talent to put a point in or take it back, apply the change, and rearrange them for free whenever you are in camp.
+
+[Enlightenment Mentor: five rows of talents from Mortal to Nascent Soul with eight selected, three points remaining, stat previews on the right, and the Spirit Transformation row ahead.]
+
+###### Gear: Loot, Refining and Sets
+
+Enemies and chests drop equipment, and the better the gear, the taller the beam of light that marks it on the ground; a chest lets you take one of three pieces of the same rarity. Equipment covers six slots (weapon, robe, crown, boots, jade pendant and ring) with eighteen base types, five rarities (Common, Uncommon, Rare, Set and Unique), five grades and nineteen kinds of random affixes, and swords come as Longswords, Heavy Swords and Short Swords, each with its own attack speed. Forty-eight Unique items each carry an exclusive effect that can change how a technique plays, and twelve sets grant bonuses at two, three and four pieces. Back in camp, the Artificer can enhance gear up to +10, reforge the value of one affix, dismantle what you don't need into materials or sell it, while your bag and storage keep every piece.
+
+###### Alchemy: A Furnace on Real Time
+
+Battles drop spirit herbs from one year to ten thousand years old. With the Alchemist in any camp, put them in the furnace: each portion of herbs that is old enough in total becomes one pill, and higher realms let one furnace hold more portions. The furnace runs on real time, an hour for a Mortal and up to twenty-four hours at Spirit Transformation, and it keeps brewing while the game is closed. Pills come out at different tiers, and at low realms many turn out as waste pills. Take a pill for Cultivation or sell it for Spirit Stones; when one comes out above your realm, take it now, or keep it until after your next breakthrough for its full effect.
+
+[Furnace: a Nascent Soul furnace holding up to three herb portions, one lit with a real-time countdown and the inventory bag on the right.]
+
+###### Playable class
+
+You play as a Sword Cultivator.
+
+#### [System requirements](https://windchimegames.com/games/path-of-cultivation/#requirements)
+
+**Minimum**
+
+- **OS:** Windows 10 64-bit
+- **Processor:** Quad-core 2.5 GHz (Intel Core i5-4460 or AMD Ryzen 3 1200)
+- **Memory:** 8 GB RAM
+- **Graphics:** OpenGL 3.3 with 2 GB VRAM (GeForce GTX 750 Ti, Radeon R7 260X or Intel UHD 630)
+- **Storage:** 8 GB available space
+- **Additional Notes:** 1280×720 or higher resolution
+
+**Recommended**
+
+- **OS:** Windows 10 or 11 64-bit
+- **Processor:** Six-core 3.0 GHz (Intel Core i5-8400 or AMD Ryzen 5 2600)
+- **Memory:** 16 GB RAM
+- **Graphics:** 4 GB VRAM (GeForce GTX 1060 or Radeon RX 580)
+- **Storage:** 8 GB available space
+- **Additional Notes:** 1920×1080; SSD recommended; 1440p and 4K need more VRAM
+
+#### [FAQ](https://windchimegames.com/games/path-of-cultivation/#faq)
+
+**[When did Path of Cultivation launch?](https://windchimegames.com/games/path-of-cultivation/#faq-release-date)**
+
+Path of Cultivation launched on Steam on December 23, 2026. The full game includes all seven regions and 40 stages of the Mortal Realm.
+
+**[Is there a free demo?](https://windchimegames.com/games/path-of-cultivation/#faq-demo)**
+
+Yes! The free demo is out now on Steam and includes all of Chapter One (Greenbamboo Plain): Qingxi Town camp, three stages, three bosses, 10 attack techniques, 11 passive techniques, the four Mortal steps and full four-language voice acting.
+
+**[Can I continue from my demo save?](https://windchimegames.com/games/path-of-cultivation/#faq-demo-save)**
+
+Yes. In the full game, select Play, find your demo save under Records and choose Upgrade to Full Game. Confirm with Convert to Full Game to keep your progress. This permanently converts the slot, so the demo can no longer open it. To keep your demo save unchanged, start a new game in an empty slot.
+
+**[Which platforms is it available on?](https://windchimegames.com/games/path-of-cultivation/#faq-platforms)**
+
+It is available on Steam for Windows and Linux (including SteamOS).
+
+**[Which languages are supported?](https://windchimegames.com/games/path-of-cultivation/#faq-languages)**
+
+Interface, subtitles and full voice-over are available in English, Simplified Chinese, Traditional Chinese and Japanese.
+
+#### [AI-generated content disclosure](https://windchimegames.com/games/path-of-cultivation/#ai-title)
+
+Generative AI tools were used as production assistance for portions of the artwork, audio and localization. All such content is pre-generated and reviewed by the developer before release. The game does not generate content with AI during play.
+
+### Alchemy Master
+
+*One Furnace, Ten Thousand Paths.*
+
+Alchemy Master launched on Steam for Windows and Linux on Oct 3, 2026. Brew pills, upgrade your furnace and ascend through 13 realms.
+
+#### [Game details](https://windchimegames.com/games/alchemy-master/#details)
+
+- URL: https://windchimegames.com/games/alchemy-master/
+- Last updated: December 26, 2026
+- Steam data as of: December 14, 2026
+- Steam App ID: 5201260
+- Steam store page: https://store.steampowered.com/app/5201260/
+- Release date: October 3, 2026 · Out now
+- US list price: US$6.99
+- Platforms: Windows, Linux
+- Controls: Keyboard & mouse
+- Genres: Xianxia alchemy incremental game, Casual, Indie, Simulation, Strategy
+- Tags: Strategy, Casual, Simulation, Sandbox, Incremental, 2D, Colorful, Xianxia
+- Languages: English (Full audio), Japanese (Full audio), Simplified Chinese (Full audio), Traditional Chinese (Full audio)
+- Developer: Wind Chime Games
+- Publisher: Wind Chime Games
+- Also known as: 丹道宗师, 丹道宗師, 錬丹宗師
+
+#### [Highlights](https://windchimegames.com/games/alchemy-master/#features)
+
+- Run an ever-evolving alchemy chamber, from one furnace to six
+- Ascend thirteen major realms from Qi Refining to Dao Ancestor
+- Sell, consume or save — every pill is a strategic choice
+- 118 talent nodes across five paths, plus artifacts and reincarnation
+
+#### [About this game](https://windchimegames.com/games/alchemy-master/#about)
+
+Run a Chinese xianxia alchemy chamber. Consume pills to gain Cultivation and ascend thirteen realms from Qi Refining to Dao Ancestor. Spend Spirit Stones on better alchemy rooms and furnaces, Cultivation on five talent paths, and saved pills on artifacts; reincarnate for permanent Fortune.
+
+###### One Furnace, Ten Thousand Paths.
+
+Alchemy Master is a single-room incremental game rooted in Chinese xianxia cultivation, alchemy, realm breakthroughs, and reincarnation. Begin at the first layer of Qi Refining and manage a continuously operating alchemy chamber. Watch pills leap from each furnace and roll across the floor as you gather resources, deepen your Cultivation, and ascend through thirteen major realms to become a Dao Ancestor.
+
+Pills are both the foundation of cultivation and the heart of every strategic choice. Consume them to gain Cultivation and break through realms. Sell them for Spirit Stones to obtain better alchemy rooms and furnaces. Invest Cultivation in five talent paths, or preserve pills to exchange for artifacts. What you consume, sell, or save determines how each cycle unfolds.
+
+All progression takes place inside one evolving alchemy chamber. Expand from one furnace to six, then hand repetitive collection duties over to the Pill-Gathering Array. New furnace slots and facility upgrades visibly transform the production floor in front of you.
+
+###### Consume Pills and Break Through the Realms
+
+Consume regular pills to turn their medicinal power into Cultivation. When you have enough, choose when to advance each layer, stage, and major realm. Begin at Qi Refining I, pass through all twelve Qi Refining layers, then ascend through Foundation Establishment, Core Formation, Nascent Soul, Spirit Transformation, and beyond until you reach Dao Ancestor. After that, infinite Dao Ancestor levels remain to be climbed.
+
+Every breakthrough succeeds. The real decision is when to save and when to advance. Higher realms unlock access to stronger pill recipes, facility promotions, and higher artifact-auction tiers. Cultivation can also be invested in talents, creating a constant choice between immediate realm progress and long-term alchemy power.
+
+###### Upgrade Your Alchemy Operation with Spirit Stones
+
+Sell pills to earn Spirit Stones. Spend them on stronger recipes, expanding and upgrading the alchemy room, promoting each furnace independently, improving the Pill-Gathering Array, or preparing a Reincarnation Pill for the next cycle. The room has twenty levels, furnaces span eight ranks, and your operation can grow from one furnace to six working at once.
+
+Furnaces continuously attempt the recipes you have mastered. A successful pill is not merely a number added to a resource bar: it launches from the furnace, lands on the floor, and rolls into view. Sweep over pills with the mouse or a virtual controller pointer to collect them, or hold the stoking control to accelerate every active furnace.
+
+Each furnace advances independently. Furnace and Pill-Gathering Array upgrades gain distinct ranks and appearances, while room upgrades improve production and random rewards. Every investment prepares you for stronger pills and more distant realms.
+
+###### Every Pill Is a Choice
+
+Each regular pill has one destination:
+
+- **Sell**: Gain Spirit Stones for recipes, room and furnace upgrades, the Pill-Gathering Array, and a future Reincarnation Pill.
+- **Consume**: Gain Cultivation for realm breakthroughs and talent activation.
+- **Save**: Store pills and exchange them for artifacts at the realm auction.
+
+No single choice can fund every form of growth. Your next furnace, breakthrough, and artifact often compete for the same batch of pills, so priorities must change with your current goal. Failed refinement may also produce Waste Pills. Sell them for a small return, or risk consuming them for a chance to gain or lose Cultivation.
+
+###### Master Talents and Trade Pills for Artifacts
+
+Five talent paths, Fire Control, Alchemy, Spirit Sense, Formations, and Artifact Arts, contain 118 nodes. Spend Cultivation to activate and improve talents that shape refining speed, success, multi-pill criticals, stability, random opportunities, automatic collection, and facility synergies.
+
+Artifacts can appear as rare room drops or in the realm auction. The auction displays an artifact's value in Spirit Stones, but completing the trade consumes an equivalent value of pills from your highest currently mastered tier. Saving pills for an artifact delays immediate Spirit Stone and Cultivation gains, but its equipment effects and affixes can transform many future batches.
+
+###### From Manual Gathering to Automation
+
+At the beginning, move the pointer through pills scattered around the furnaces to collect them. Once purchased and upgraded, the Pill-Gathering Array periodically gathers all furnace-side products and eligible random pills.
+
+Choose one automatic policy for all regular pills: store everything, sell everything, consume everything, or split them between selling and consuming. Automation removes repetitive movement, but it never chooses your next construction project, cultivation route, artifact build, or moment of reincarnation.
+
+###### Reincarnation Is Not Starting Over
+
+After gathering enough Spirit Stones, purchase and consume a Reincarnation Pill. Reincarnation resets most construction and cultivation progress from the current cycle, then converts your real accomplishments into permanent Fortune. Fortune strengthens production and random gains in every later cycle, steadily shortening roads that once felt distant.
+
+You may also postpone reincarnation and continue climbing infinite Dao Ancestor levels. You decide when a cycle ends and how much present progress to exchange for future speed.
+
+###### Key Features
+
+- Pill recipes from Tier 0 through Tier 12, eight furnace ranks, and up to six independently upgraded furnaces.
+- Twenty alchemy-room levels, ten Pill-Gathering Array levels, and configurable automatic pill handling.
+- Thirteen major realms, infinite Dao Ancestor progression, and 118 nodes across five talent paths.
+- Random pills and artifacts, realm auctions, equipment affixes, a codex, statistics, and cycle archives.
+- Keyboard and mouse, native controller navigation, and touch assistance, with UI scaling, reduced-flash, and trail options.
+- Autosaves, ten manual save slots, and Steam Cloud support.
+
+###### About Offline Progress
+
+The alchemy chamber produces while the game process is running. Time spent minimized is batch-resolved when you return. After you close the game, your chamber keeps refining at the output it had when you left, and everything is settled when you come back: up to 24 hours at a time, plus 3 hours per reincarnation, to a maximum of 3 days. With the Pill-Gathering Array, pills are sold, used, or stored by your chosen policy while you are away; without it, they wait beside the furnaces for you to collect.
+
+#### [System requirements](https://windchimegames.com/games/alchemy-master/#requirements)
+
+**Minimum**
+
+- **OS:** Windows 10 (64-bit)
+- **Processor:** Intel Core i3-6100 / AMD FX-8350 (x86_64, SSE4.2)
+- **Memory:** 8 GB RAM
+- **Graphics:** Intel HD Graphics 510 / AMD Radeon R5 (full Vulkan 1.0 support)
+- **Storage:** 2 GB available space
+- **Additional Notes:** Requires a 1280 x 720 or higher-resolution display, keyboard, and mouse or Gamepad input.
+
+**Recommended**
+
+- **OS:** Windows 11 (64-bit)
+- **Processor:** Intel Core i5-6600K / AMD Ryzen 5 1600 (x86_64)
+- **Memory:** 8 GB RAM
+- **Graphics:** NVIDIA GeForce GTX 1050 / AMD Radeon RX 460 (full Vulkan 1.2 support)
+- **Storage:** 2 GB available space
+- **Additional Notes:** Requires a 1280 x 720 or higher-resolution display, keyboard, and mouse or Gamepad input.
+
+#### [FAQ](https://windchimegames.com/games/alchemy-master/#faq)
+
+**[Is there an endgame?](https://windchimegames.com/games/alchemy-master/#faq-endgame)**
+
+After reaching Dao Ancestor, infinite Dao Ancestor levels remain, and reincarnation grants permanent Fortune for the next cycle.
+
+**[Which platforms is it available on?](https://windchimegames.com/games/alchemy-master/#faq-platforms)**
+
+It is available on Steam for Windows and Linux (including SteamOS).
+
+**[Which languages are supported?](https://windchimegames.com/games/alchemy-master/#faq-languages)**
+
+Interface, subtitles and full voice-over are available in English, Simplified Chinese, Traditional Chinese and Japanese.
+
+#### [AI-generated content disclosure](https://windchimegames.com/games/alchemy-master/#ai-title)
+
+Generative AI tools were used as production assistance for portions of the artwork, audio and localization. All such content is pre-generated and reviewed by the developer before release. The game does not generate content with AI during play.
+
+### Cultivation Road
+
+*Journey Far. Cultivate Beyond.*
+
+Cultivation Road launched on Steam for Windows and Linux on Aug 19, 2026. Let 12 companions fight alongside you as you collect relics and grow your sect.
+
+#### [Game details](https://windchimegames.com/games/cultivation-road/#details)
+
+- URL: https://windchimegames.com/games/cultivation-road/
+- Last updated: December 26, 2026
+- Steam data as of: December 14, 2026
+- Steam App ID: 5026010
+- Steam store page: https://store.steampowered.com/app/5026010/
+- Release date: August 19, 2026 · Out now
+- US list price: US$5.99
+- Platforms: Windows, Linux
+- Controls: Full controller support
+- Genres: 2D idle cultivation game, Casual, Indie, RPG, Strategy
+- Tags: Casual, Strategy, RPG, Tower Defense, Auto Battler, 2D Platformer, Incremental, Idler
+- Languages: English (Full audio), Japanese (Full audio), Simplified Chinese (Full audio), Traditional Chinese (Full audio)
+- Developer: Wind Chime Games
+- Publisher: Wind Chime Games
+- Also known as: 万里仙途, 萬里仙途, 果てなき仙路
+
+#### [Highlights](https://windchimegames.com/games/cultivation-road/#features)
+
+- A 2D side-scrolling idle journey with automatic combat
+- Travel with the protagonist and twelve fellow cultivators
+- Grow your sect from a humble foothold to a Lv.50 powerhouse
+- Twenty layered environments and a boss route beyond 8,100 li
+
+#### [About this game](https://windchimegames.com/games/cultivation-road/#about)
+
+"Cultivation Tower" 2.0 "Cultivation Road", 2D side-scrolling idle cultivation game. Lead the protagonist and 12 fellow cultivators on an automatic journey along the immortal path, battling and collecting treasures, managing your sect, constantly reaching new heights in twenty different scenes.
+
+###### Walk an Ever-Unfolding Road
+
+"Cultivation Road" is the 2.0 version of "Cultivation Tower", a 2D side-scrolling idle cultivation game. Your party travels east along a continuous road while enemies and bosses hold positions at different distances. Once combat begins, the protagonist, allies, and enemies act on independent attack timers. Clear the way and the journey resumes.
+
+###### Guide the Journey, Not Every Strike
+
+Travel and combat unfold automatically while you decide where every Spirit Stone goes. Develop the protagonist and allies, choose which Spells to master first, repeat a cleared distance for resources, or return to the frontier. When you want a faster pace, hold the battlefield to accelerate allied attacks and revival timers.
+
+###### Travel with Twelve Allies
+
+The protagonist and all twelve unlocked allies can fight together. Every character has independent attack, health, movement, and revival timing, so surviving allies keep the battle moving even while the protagonist recovers. The protagonist can also advance through thirteen realm stages, each with a new appearance and further growth.
+
+###### The sect was transformed from a dilapidated and small sect into a magnificent and powerful prestigious sect
+
+Begin with a humble foothold and build your Sect during the current cycle. All fifty levels have distinct appearances. Five roles unlock as the Sect grows: Supreme Elder, Grand Elder, Second Elder, Sect Master, and Vice Master. Assign the protagonist or an ally to keep Spirit Stones flowing.
+
+###### Shape Every Cycle with Spells and Relics
+
+Six Spells alter combat, movement, revival, and party synergy. Thirty-one relics provide combat, income, and special-mechanic bonuses, and remain permanently across cycles. When the road becomes too demanding, begin another cycle and carry those accumulated advantages into the next journey.
+
+###### Cross Twenty Layered Environments
+
+Layered skies, distant scenery, and seamless roads form twenty continuous side-view environments. The first nineteen cycles unlock new scenery in sequence, and unlocked themes can be selected from the Bestiary. Beyond 8,100 li, the road continues through an extended cycle of boss encounters.
+
+###### Key Features
+
+- Continuous side-view travel, fixed-distance encounters, and automatic combat
+- One protagonist and twelve single-instance allies who can fight together
+- Thirteen protagonist realm stages, six Spells, and thirty-one permanent relics
+- A Lv.1-50 Sect with five roles and fifty distinct appearances
+- Twenty layered environments, repeatable distances, and a boss route beyond 8,100 li
+- Interface, subtitles, and character voices in Simplified Chinese, Traditional Chinese, English, and Japanese
+
+#### [System requirements](https://windchimegames.com/games/cultivation-road/#requirements)
+
+**Minimum**
+
+- **OS:** Windows 10 (64-bit)
+- **Processor:** Intel Core i3-6100 / AMD FX-8350 (x86_64, SSE4.2)
+- **Memory:** 8 GB RAM
+- **Graphics:** Intel HD Graphics 510 / AMD Radeon R5 (full Vulkan 1.0 support)
+- **Storage:** 2 GB available space
+- **Additional Notes:** Requires a 1280 x 720 or higher-resolution display, keyboard, and mouse or Gamepad input.
+
+**Recommended**
+
+- **OS:** Windows 11 (64-bit)
+- **Processor:** Intel Core i5-6600K / AMD Ryzen 5 1600 (x86_64)
+- **Memory:** 8 GB RAM
+- **Graphics:** NVIDIA GeForce GTX 1050 / AMD Radeon RX 460 (full Vulkan 1.2 support)
+- **Storage:** 2 GB available space
+- **Additional Notes:** Requires a 1280 x 720 or higher-resolution display, keyboard, and mouse or Gamepad input.
+
+#### [FAQ](https://windchimegames.com/games/cultivation-road/#faq)
+
+**[Is this a new game or an update to Cultivation Tower?](https://windchimegames.com/games/cultivation-road/#faq-cultivation-tower)**
+
+Cultivation Road is the 2.0 version of Cultivation Tower, rebuilt as a continuous side-scrolling journey with allies, a sect and relics.
+
+**[Which platforms is it available on?](https://windchimegames.com/games/cultivation-road/#faq-platforms)**
+
+It is available on Steam for Windows and Linux (including SteamOS).
+
+**[Which languages are supported?](https://windchimegames.com/games/cultivation-road/#faq-languages)**
+
+Interface, subtitles and full voice-over are available in English, Simplified Chinese, Traditional Chinese and Japanese.
+
+#### [AI-generated content disclosure](https://windchimegames.com/games/cultivation-road/#ai-title)
+
+Generative AI tools were used as production assistance for portions of the artwork, audio and localization. All such content is pre-generated and reviewed by the developer before release. The game does not generate content with AI during play.
+
+## Game guides
+
+### [How to transfer a Path of Cultivation demo save](https://windchimegames.com/support/path-of-cultivation-demo-save/)
+
+In Path of Cultivation, select Play, find your demo slot under Records and choose Upgrade to Full Game. You can transfer mid-chapter. The change is permanent.
+
+[Wind Chime Games](https://windchimegames.com/about/) · [Path of Cultivation](https://windchimegames.com/games/path-of-cultivation/) · Based on v1.1.0 · Last updated 2026-12-27
+
+#### [Which save slot should I use?](https://windchimegames.com/support/path-of-cultivation-demo-save/#choices)
+
+The Path of Cultivation demo and full game share a local save folder with three independent slots. Your choice depends on whether you still want to open this character in the demo.
+
+| What you want to do | Which slot to choose in the full game |
+| --- | --- |
+| Continue with your demo progress | Upgrade the original demo slot |
+| Keep the original character playable in the demo | Start fresh in a different, empty slot |
+
+> **The upgrade creates no extra copy.** Only the full game can open a converted save. Your other two slots stay as they were.
+
+#### [Where is the upgrade button?](https://windchimegames.com/support/path-of-cultivation-demo-save/#steps)
+
+1. Install or update the full game on the computer where you played the demo. Launch the full game and select **Play**.
+2. Open **Records** and look for the slot marked as a demo save. **Upgrade to Full Game** appears in place of **Continue** on that slot.
+3. Select **Upgrade to Full Game**. Double-check the slot, then confirm with **Convert to Full Game**. Open the converted record to resume.
+
+**No upgrade button?** Check that you launched the full game and selected the original demo save. An empty slot has no progress to convert. The shared folder is local, so check that your demo record is on this computer if you switched devices.
+
+#### [What carries over and where do I go next?](https://windchimegames.com/support/path-of-cultivation-demo-save/#progress)
+
+You keep your realm, Cultivation, Spirit Stones, equipment, techniques and cleared stages.
+
+If you stopped partway through Chapter 1, pick up where you left off. If you already finished its last conversation, open the world map and travel to Baishi Market in the Redrock Plains for your next expedition.
+
+#### [Official Steam announcements](https://windchimegames.com/support/path-of-cultivation-demo-save/#sources)
+
+- [How demo save conversion works](https://store.steampowered.com/news/app/5463680/view/716798804316127780?l=english) (2026-12-21)
+- [Version 1.1.0 launch and Chapter 2](https://store.steampowered.com/news/app/5463680/view/430820323235989541?l=english) (2026-12-23)
+
+### [Alchemy Master offline earnings calculator and caps](https://windchimegames.com/support/alchemy-master-offline-earnings/)
+
+Alchemy Master credits up to 24 hours per absence, plus 3 hours per completed reincarnation. The cap reaches 72 hours after 16 reincarnations.
+
+[Wind Chime Games](https://windchimegames.com/about/) · [Alchemy Master](https://windchimegames.com/games/alchemy-master/) · Based on v1.6.0 · Last updated 2026-12-27
+
+#### [How much offline time counts?](https://windchimegames.com/support/alchemy-master-offline-earnings/#calculator)
+
+Take the smaller of **24 hours + 3 hours × completed reincarnations** and **72 hours**. Use zero for your first cycle. An absence under one minute earns nothing.
+
+| Completed reincarnations | Cap per absence |
+| --- | --- |
+| 0 | 24 hours |
+| 4 | 36 hours |
+| 8 | 48 hours |
+| 16 or more | 72 hours |
+
+For example, if you leave for 60 hours after eight reincarnations, you get 48 hours of production. The extra 12 hours earn nothing. If you leave for just 2 hours and 30 minutes at the same point, all of that time counts.
+
+#### [How do I collect offline earnings?](https://windchimegames.com/support/alchemy-master-offline-earnings/#claim)
+
+1. Check your formula, furnaces and collection policy before leaving. You get 100% of the output for the credited time based on your realm, formula, furnaces, talents, artifacts and Fortune at departure.
+2. Closing the game, returning to the main menu and leaving your computer asleep with the game running all count as time away. When you minimize the game or switch windows, the chamber keeps running in the background without an offline cap.
+3. Select **Continue** on the main menu or load your autosave. In **While You Were Away**, compare the total time away with the credited time, then check your Stones, Cultivation and pills.
+
+#### [Why are my rewards missing?](https://windchimegames.com/support/alchemy-master-offline-earnings/#missing-rewards)
+
+- **No settlement appeared.** Make sure you were away for at least a minute. Loading a manual save skips offline earnings. A system clock earlier than the save time also prevents settlement.
+- **I made pills but got no Stones.** Without the Pill-Gathering Array, collect the pills beside your furnaces. If you own the array, check whether it sells, uses, stores or splits the pills.
+- **The Auction and timers stayed the same.** The Auction pauses offline. Random pills, artifacts and Stoking are inactive too. Time away adds nothing to play time or cycle time.
+
+#### [Official Steam announcements](https://windchimegames.com/support/alchemy-master-offline-earnings/#sources)
+
+- [Update 1.6.0 on offline earnings and reincarnation](https://store.steampowered.com/news/app/5201260/view/689771494788564215?l=english) (2026-10-17)
+
+### [Why can’t my ally break through in Cultivation Road?](https://windchimegames.com/support/cultivation-road-ally-breakthroughs/)
+
+A Cultivation Road ally needs the right level and enough Spirit Stones. Your hero must reach the target realm first. Hover over the button to check it.
+
+[Wind Chime Games](https://windchimegames.com/about/) · [Cultivation Road](https://windchimegames.com/games/cultivation-road/) · Based on v2.6.0 · Last updated 2026-12-27
+
+#### [What should I check when an ally stops leveling?](https://windchimegames.com/support/cultivation-road-ally-breakthroughs/#requirements)
+
+Each new ally starts at Qi Refining. Check the current realm on the ally’s card. Leveling pauses at the breakthrough threshold until the ally advances to the next realm.
+
+| What you see | What to do |
+| --- | --- |
+| The ally is below the required level | Spend Spirit Stones to level that ally first |
+| The button says the hero’s realm is too low | Advance the hero to the realm shown in the tooltip |
+| Both requirements are met but you are short on Stones | Lock a cleared distance to gather resources, then try again |
+
+Suppose both the hero and the ally are at Qi Refining. Even if the ally has reached the level cap, the hero must reach Foundation Establishment first. You can then pay the ally’s breakthrough cost.
+
+#### [Why did an x10 or x100 upgrade stop?](https://windchimegames.com/support/cultivation-road-ally-breakthroughs/#batch)
+
+When a batch reaches a breakthrough, the game checks the hero’s realm and the Spirit Stones left. If both requirements are met, the ally breaks through automatically and keeps leveling.
+
+If the batch stops, look at the ally’s card and hover over the breakthrough button. Once the hero’s realm is high enough, budget for the breakthrough itself as well as the levels leading up to it.
+
+#### [How does a breakthrough affect attack and health?](https://windchimegames.com/support/cultivation-road-ally-breakthroughs/#growth)
+
+An ally who breaks through gains a share of the hero’s attack and health. The ally benefits when the hero levels up or breaks through. Leveling the ally within the new realm increases that share.
+
+An ally a realm behind the hero is still limited by the ally’s own realm. Check that ally’s next breakthrough requirements before allocating your next batch of Spirit Stones.
+
+#### [Official Steam announcements](https://windchimegames.com/support/cultivation-road-ally-breakthroughs/#sources)
+
+- [Version 2.6.0 ally breakthroughs](https://store.steampowered.com/news/app/5026010/view/678514508654706808?l=english) (2026-11-05)
+- [Version 2.1.0 journey and distance controls](https://store.steampowered.com/news/app/5026010/view/696522455474242470?l=english) (2026-08-31)
+
+## Support
+
+**Where can I buy your games?**
+
+Open a game page and follow its Steam link to buy a released game or wishlist an upcoming title.
+
+**How do I report a bug?**
+
+Please use the contact form and choose “Technical support”. Include your game version, operating system and steps to reproduce.
+
+**How do I request a refund?**
+
+Purchases are handled by Steam. Please follow Steam’s refund policy at help.steampowered.com.
+
+**Which games support Steam Cloud?**
+
+The full versions of Path of Cultivation, Alchemy Master and Cultivation Road list Steam Cloud. The Path of Cultivation demo does not list it. Check for your demo save on the original computer before converting it.
+
+## Studio news
+
+### Path of Cultivation is out now on Steam
+
+December 23, 2026 · Release · Path of Cultivation
+
+https://windchimegames.com/news/path-of-cultivation-launch/
+
+**Path of Cultivation 1.1.0** is out now on Steam for Windows and Linux!
+
+Wondering what lies beyond Greenbamboo Plain? Once you finish Chapter One, your next stop is Baishi Market.
+
+**You can carry over your demo save** even if you’re still partway through Chapter One. The full game upgrades the save in its original slot. **This upgrade is permanent. The demo can no longer load that save once you upgrade it.**
+
+#### From Qingxi Town to Heaven’s Gate
+
+The full game takes you across **seven regions and forty stages** in the Mortal Realm, each stage with its own boss. You’ll wander as a rogue cultivator, join a sect and eventually found one of your own. Then you’ll join forces with the other sects to break the seal on Heaven’s Gate.
+
+Advance beyond the demo’s Innate stage, from Qi Refining all the way to **Spirit Transformation**. Bring technique books back to camp to learn Sword Cultivator techniques. Once you’ve learned one, it can turn up among your three choices at level-up. Try pairing it with a piece of Unique gear that changes how it works.
+
+Clear Heaven’s Gate to unlock the **Primordial Trial**. You can take it on as often as you like. Reach Spirit Transformation to face enemies and bosses found only in the trial.
+
+[Buy Path of Cultivation on Steam](https://store.steampowered.com/app/5463680/?l=english) or [play all of Chapter One for free](https://store.steampowered.com/app/5661730/?l=english).
+
+### Announcing Gate of Tang
+
+December 14, 2026 · Announcement · Gate of Tang
+
+https://windchimegames.com/news/gate-of-tang-announced/
+
+We are excited to announce our newest game: **Gate of Tang**.
+
+The year is 742 AD, the first year of the Tianbao era. You are a humble clerk with no noble backing behind a wooden desk at **Chunming Gate**, the eastern gateway of Tang Dynasty Chang'an.
+
+#### What to expect
+
+- **Entry & Exit Post inspection**: cross-check 13 document types against your rulebook, seal registry, route and ward maps, coin samples, ruler and steelyard.
+- **Consequences inside the capital**: uncaught culprits stir up incidents across Chang'an — spot early omens to intervene, or catch them fleeing through the Exit Post.
+- **Honesty or shady shortcuts**: stretch your stipend to keep your family fed, or risk bribes, skimming and back-alley brokers while building favors across eight Chang'an bureaus.
+- **Twenty-one years of Tang history**: live through Prosperity, Decline, Rebellion and Recovery from 742 to 763 AD, with 16 endings and three adjustable difficulties.
+- **Four languages**: planned with **English, Simplified Chinese, Traditional Chinese and Japanese** support on Windows and Linux.
+
+Gate of Tang is planned for **Q1 2027** on Steam — [add it to your wishlist](https://store.steampowered.com/app/5668450/?l=english) and follow us for development updates!
+
+### The Path of Cultivation Free Demo Is Out Now
+
+December 3, 2026 · Release · Path of Cultivation
+
+https://windchimegames.com/news/path-of-cultivation-demo/
+
+> This article predates the full release. Path of Cultivation launched on Steam for Windows and Linux on Dec 23, 2026. [Path of Cultivation is out now on Steam](https://windchimegames.com/news/path-of-cultivation-launch/)
+
+The free demo of **Path of Cultivation** is out now on Steam for Windows and Linux!
+
+Step into the shoes of a martial hall youth from Qingxi Town and take your first steps on the road to immortality across all of Chapter One, the **Greenbamboo Plain**.
+
+#### What the demo includes
+
+- **Full Chapter One**: Qingxi Town camp and three stages — Outskirts Road Patrol, Pursuit on the Mountain Road and Fateful Meeting at Black Pine.
+- **Three multi-phase bosses**: face Ghosthead Blade, Mountain-Burrowing Leopard and Mountain-Guarding Tiger, then unlock the higher Torment and Calamity difficulties after clearing.
+- **Roguelite builds & camp progression**: mix 10 attack techniques and 11 passive techniques, advance through the four Mortal steps up to Innate, refine gear at the Artificer and brew pills in a real-time furnace.
+- **Four-language voice acting**: full interface, subtitles and voice-over in **English, Simplified Chinese, Traditional Chinese and Japanese**.
+
+[Download the free demo on Steam](https://store.steampowered.com/app/5661730/?l=english) and let us know what you think — if you enjoy it, please leave a review on the demo page!
+
+### Announcing Path of Cultivation
+
+October 20, 2026 · Announcement · Path of Cultivation
+
+https://windchimegames.com/news/path-of-cultivation-announced/
+
+> This article predates the full release. Path of Cultivation launched on Steam for Windows and Linux on Dec 23, 2026. [Path of Cultivation is out now on Steam](https://windchimegames.com/news/path-of-cultivation-launch/)
+
+We are excited to announce our next game: **Path of Cultivation**.
+
+Path of Cultivation follows one mortal’s road to immortality. Begin in a quiet bamboo village in the Central Province of the mortal realm, cross red sandstone plains, cloud-carved highlands and herb valleys, and climb toward the legendary Heavenly Gate in the far north.
+
+#### What to expect
+
+- A world map that reveals itself as you travel, with fast travel between camps you have visited.
+- Seven regions and forty stages in the mortal realm chapter.
+- Full **English, Simplified Chinese, Traditional Chinese and Japanese** support at launch.
+
+### Alchemy Master is out now on Steam
+
+October 3, 2026 · Release · Alchemy Master
+
+https://windchimegames.com/news/alchemy-master-launch/
+
+**Alchemy Master** is now available on Steam for Windows and Linux!
+
+Alchemy Master is a single-room incremental game rooted in Chinese xianxia cultivation. Run a continuously operating alchemy chamber, watch pills leap from your furnaces and roll across the floor, and decide what to do with every one of them.
+
+#### Launch highlights
+
+- Grow your alchemy chamber **from one furnace to six**, then let the Pill-Gathering Array take over collection.
+- Consume pills to ascend **thirteen major realms**, from Qi Refining to Dao Ancestor — and beyond.
+- Sell, consume or save: every pill is a strategic choice between Spirit Stones, Cultivation and artifacts.
+- **Five talent paths**, artifacts and reincarnation for permanent Fortune.
+- Full **English, Simplified Chinese, Traditional Chinese and Japanese** support.
+
+One furnace, ten thousand paths. We cannot wait to see which path you choose — and if you enjoy the game, please leave a review on Steam!
+
+### Cultivation Road is out now on Steam
+
+August 19, 2026 · Release · Cultivation Road
+
+https://windchimegames.com/news/cultivation-road-launch/
+
+**Cultivation Road** is now available on Steam for Windows and Linux!
+
+Cultivation Road is the 2.0 version of *Cultivation Tower* — a 2D side-scrolling idle cultivation game. Your party travels east along an ever-unfolding road while enemies and bosses wait at different distances. You do not need to control every strike: decide where your spirit stones go, which techniques to master and when to push the front line.
+
+#### Launch highlights
+
+- Travel alongside up to **twelve companions**, each with their own attack, health and revive rhythm.
+- Break through **thirteen cultivation stages** with new looks and growth.
+- Grow your sect from a humble hut into a grand and famous school.
+- Full **English, Simplified Chinese, Traditional Chinese and Japanese** support.
+
+Thank you to everyone who wishlisted, tested and shared feedback with us. If you enjoy the game, a Steam review helps a small studio more than you might think. See you on the road!
+
+### Hello, world: Wind Chime Games is here
+
+December 15, 2025 · Announcement
+
+https://windchimegames.com/news/studio-founded/
+
+Today we are happy to introduce **Wind Chime Games**, a new indie games studio founded in Canada in December 2025.
+
+#### Why a wind chime?
+
+A wind chime is a simple thing: a little metal, a little string and a passing breeze. Yet the sound it makes brings a moment of joy to everyone nearby. Our slogan says it best — *a gentle breeze, a chime of joy for all.* That is the feeling we want our games to leave behind.
+
+#### What we make
+
+We focus on games that are easy to pick up, deep enough to master and generous with content. Every game we release launches in **English, Simplified Chinese, Traditional Chinese and Japanese**, so players around the world can enjoy it in their own language.
+
+#### What comes next
+
+Our first titles are already in development. Follow our [Steam curator page](https://store.steampowered.com/curator/46609132) and subscribe to the newsletter at the bottom of this page to hear about them first.
+
+Thank you for being here at the very beginning!
+
+## Legal
+
+- [Privacy Policy](https://windchimegames.com/privacy/)
+- [Terms of Use](https://windchimegames.com/terms/)
+- [AI Content Disclosure](https://windchimegames.com/legal/ai-disclosure/)
+- This file in other languages: [简体中文](https://windchimegames.com/zh-cn/llms-full.txt), [繁體中文](https://windchimegames.com/zh-tw/llms-full.txt), [日本語](https://windchimegames.com/ja/llms-full.txt)

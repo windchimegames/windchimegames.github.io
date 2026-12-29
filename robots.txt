@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://windchimegames.com
+Sitemap: https://windchimegames.com/sitemap.xml

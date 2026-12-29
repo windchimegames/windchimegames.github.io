@@ -1,0 +1,7 @@
+:HL["/_next/static/chunks/0-8vfda3_kesi.css","style"]
+:HL["/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/abc90e3a599e849c-s.p.2y2uoi4t910qy.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"games","h":64,"c":"$Q3"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"zh-tw","s":["about","careers","contact","feed.xml","games","legal","llms-full.txt","llms.txt","news","press","privacy","support","terms"]},"h":65584,"c":"$Q2"}]]
+0:{"b":"DxlfrJJTEwLGKKUGS4YHS","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
